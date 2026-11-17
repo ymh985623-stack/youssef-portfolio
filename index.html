@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808">
+<meta name="theme-color" content="#070914">
 <meta name="description" content="Youssef Mahmoud - Web Developer Portfolio">
 <title>YOUSSEF MAHMOUD | Portfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--gold:#d9ad55;--bg:#080808;--card:#131313;--muted:#aaa}
+:root{--gold:#8b72ff;--bg:#070914;--card:#131313;--muted:#aaa}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:#fff;font-family:Cairo,sans-serif;overflow-x:hidden}
@@ -16,7 +16,7 @@ body.en{font-family:Outfit,sans-serif}
 a{text-decoration:none;color:inherit}
 button{font:inherit;cursor:pointer}
 .container{width:min(1120px,90%);margin:auto}
-header{position:fixed;top:0;width:100%;z-index:10;background:#080808eF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff15}
+header{position:fixed;top:0;width:100%;z-index:10;background:#070914eF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff15}
 .nav{height:72px;display:flex;align-items:center;justify-content:space-between}
 .logo{font:800 23px Outfit}.logo span{color:var(--gold)}
 nav{display:flex;gap:22px}
@@ -26,9 +26,9 @@ nav a:hover{color:var(--gold)}
 .small{background:#191919;color:white;border:1px solid #444;padding:7px 12px;border-radius:8px}
 .menu{display:none}
 .hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;position:relative}
-.hero:before{content:"";position:absolute;width:450px;height:450px;right:-200px;top:10%;background:#d9ad5520;filter:blur(100px);border-radius:50%}
+.hero:before{content:"";position:absolute;width:450px;height:450px;right:-200px;top:10%;background:#397bff30;filter:blur(100px);border-radius:50%}
 .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.tag{color:var(--gold);border:1px solid #d9ad5560;padding:8px 15px;border-radius:30px;display:inline-block;margin-bottom:20px;font-size:13px}
+.tag{color:var(--gold);border:1px solid #7c5cff66;padding:8px 15px;border-radius:30px;display:inline-block;margin-bottom:20px;font-size:13px}
 h1{font-size:clamp(38px,6vw,68px);line-height:1.25;margin-bottom:15px}
 h1 span{color:var(--gold)}
 .hero p,.panel p{color:var(--muted);line-height:2}
@@ -38,8 +38,8 @@ h1 span{color:var(--gold)}
 .btn.secondary{color:var(--gold)}
 .btn:hover{transform:translateY(-4px)}
 .avatar-wrap{display:flex;justify-content:center}
-.avatar{width:270px;height:270px;border-radius:50%;border:2px solid var(--gold);background:radial-gradient(circle,#382c17,#111 70%);display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 0 70px #d9ad5520;position:relative}
-.avatar:after{content:"";position:absolute;inset:-13px;border:1px dashed #d9ad5580;border-radius:50%;animation:spin 24s linear infinite}
+.avatar{width:270px;height:270px;border-radius:50%;border:2px solid var(--gold);background:radial-gradient(circle,#17234a,#111 70%);display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 0 70px #397bff30;position:relative}
+.avatar:after{content:"";position:absolute;inset:-13px;border:1px dashed #7c5cff88;border-radius:50%;animation:spin 24s linear infinite}
 .avatar strong{font:800 85px Outfit;color:var(--gold)}
 .avatar small{font:700 12px Outfit;letter-spacing:3px}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -57,7 +57,7 @@ section{padding:90px 0}
 .stat span{font-size:12px;color:#aaa}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
 .card{transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#d9ad5570}
+.card:hover{transform:translateY(-6px);border-color:#7c5cff77}
 .symbol{font-size:30px;color:var(--gold);margin-bottom:10px}
 .card h3{font-size:18px;margin-bottom:8px}
 .card p{font-size:13px;color:#aaa;line-height:1.9}
@@ -86,7 +86,7 @@ footer strong{color:var(--gold)}
 #zoom.show{display:flex}
 #zoom img{max-width:95%;max-height:85vh;border-radius:12px}
 #zoom button{position:absolute;top:18px;left:20px;background:#222;color:white;border:0;border-radius:50%;width:42px;height:42px;font-size:25px}
-.visitor{position:fixed;bottom:12px;left:12px;z-index:5;background:#181818;border:1px solid #d9ad5570;border-radius:30px;padding:8px 13px;font-size:11px;color:#ddd}
+.visitor{position:fixed;bottom:12px;left:12px;z-index:5;background:#181818;border:1px solid #7c5cff77;border-radius:30px;padding:8px 13px;font-size:11px;color:#ddd}
 .visitor b{color:var(--gold)}
 @media(max-width:800px){
  nav{display:none;position:absolute;top:72px;right:0;width:100%;background:#111;padding:20px;flex-direction:column;text-align:center}
@@ -102,9 +102,182 @@ footer strong{color:var(--gold)}
  .gallery-item{flex-basis:100%;min-width:100%}
 }
 @media(max-width:480px){.cards{grid-template-columns:1fr}.heading h2{font-size:29px}}
+
+/* Modern blue and purple upgrade */
+:root {
+  --gold: #8b72ff;
+  --bg: #070914;
+  --card: #11172b;
+  --muted: #aab3ca;
+}
+body {
+  background:
+    radial-gradient(ellipse at 15% 10%, #263d8525, transparent 38%),
+    radial-gradient(ellipse at 85% 45%, #783cff18, transparent 35%),
+    var(--bg);
+}
+header {
+  background: #070914eF;
+  border-bottom-color: #637bff35;
+}
+.hero:before {
+  background: #536dff35;
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: -170px;
+  bottom: 0;
+  border-radius: 50%;
+  background: #8b45ff22;
+  filter: blur(90px);
+  pointer-events: none;
+}
+h1 span, .logo span {
+  background: linear-gradient(100deg, #62b5ff, #a477ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.btn.primary {
+  background: linear-gradient(110deg, #397cff, #925bff);
+  color: white;
+  border: 0;
+  box-shadow: 0 8px 28px #624cff40;
+}
+.btn.secondary {
+  color: #a98cff;
+  border-color: #8b72ff;
+}
+.btn:hover, .card:hover {
+  box-shadow: 0 12px 35px #536dff20;
+}
+.avatar {
+  border-color: #8b72ff;
+  background: radial-gradient(circle, #263d75, #101329 72%);
+  box-shadow: 0 0 75px #526cff35;
+}
+.avatar strong {
+  color: #9b91ff;
+}
+.avatar:after {
+  border-color: #62aaff99;
+}
+.panel, .card, .contact-item {
+  background: linear-gradient(145deg, #141c35, #101426);
+  border-color: #738bff25;
+}
+.card:hover {
+  border-color: #8b72ff99;
+}
+.skill, .stat {
+  background: #121a31;
+  border-color: #657dff40;
+}
+.contact-item a, .contact-item span, .symbol, .eyebrow {
+  color: #a58cff;
+}
+footer strong {
+  color: #a58cff;
+}
+.intro-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: #070914;
+  animation: introOut .8s ease 1.7s forwards;
+  pointer-events: none;
+}
+.intro-content {
+  animation: introIn 1s ease both;
+}
+.intro-logo {
+  font: 900 76px Outfit, sans-serif;
+  color: #62aaff;
+  text-shadow: 0 0 35px #536dff99;
+}
+.intro-logo span {
+  color: #a477ff;
+}
+.intro-content h2 {
+  font: 800 19px Outfit, sans-serif;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+.intro-content p {
+  color: #aab3ca;
+  font: 11px Outfit, sans-serif;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+.intro-line {
+  width: 130px;
+  height: 3px;
+  border-radius: 5px;
+  margin: 22px auto 0;
+  background: linear-gradient(90deg, #397cff, #a477ff);
+  animation: lineGrow 1.2s ease both;
+}
+@keyframes introIn {
+  from { opacity: 0; transform: translateY(25px) scale(.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes introOut {
+  to { opacity: 0; visibility: hidden; }
+}
+@keyframes lineGrow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.floating-whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 22px;
+  z-index: 100;
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: linear-gradient(140deg, #397cff, #925bff);
+  font-size: 30px;
+  box-shadow: 0 7px 25px #536dff66;
+  transition: .25s;
+}
+.floating-whatsapp:hover {
+  transform: translateY(-5px) scale(1.06);
+}
+.visitor {
+  border-color: #7c5cff77;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  .intro-screen { display: none; }
+}
+
 </style>
 </head>
 <body>
+
+<div class="intro-screen" aria-label="Welcome">
+  <div class="intro-content">
+    <div class="intro-logo">YM<span>.</span></div>
+    <h2>YOUSSEF MAHMOUD</h2>
+    <p>WEB DESIGN & DEVELOPMENT</p>
+    <div class="intro-line"></div>
+  </div>
+</div>
+
 <header>
 <div class="container nav">
 <a class="logo" href="#home">YOUSSEF<span>.</span></a>
@@ -200,14 +373,20 @@ footer strong{color:var(--gold)}
 <div class="container">
 <div class="heading reveal"><span class="eyebrow">GET IN TOUCH</span><h2 data-ar="تواصل معي" data-en="Contact Me">تواصل معي</h2><p data-ar="هل لديك فكرة مشروع؟ يسعدني أن نتحدث عنها." data-en="Have a project idea? Let's talk about it.">هل لديك فكرة مشروع؟ يسعدني أن نتحدث عنها.</p></div>
 <div class="contact-grid reveal">
-<div class="contact-item"><span>WHATSAPP</span><b data-ar="تواصل عبر واتساب" data-en="Contact on WhatsApp">تواصل عبر واتساب</b><a href="https://wa.me/201000000000" target="_blank" rel="noopener">Open WhatsApp ↗</a></div>
+<div class="contact-item"><span>WHATSAPP</span><b data-ar="تواصل عبر واتساب" data-en="Contact on WhatsApp">تواصل عبر واتساب</b><a href="https://wa.me/201274874604" target="_blank" rel="noopener">Open WhatsApp ↗</a></div>
 <div class="contact-item"><span>FACEBOOK</span><b data-ar="صفحة فيسبوك" data-en="Facebook Page">صفحة فيسبوك</b><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a></div>
+<div class="contact-item"><span>PHONE</span><b data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</b><a href="tel:01274874604" dir="ltr">01274874604 ↗</a></div>
 </div>
 </div>
 </section>
 </main>
 <footer>© 2026 <strong>YOUSSEF MAHMOUD</strong> — <span data-ar="جميع الحقوق محفوظة" data-en="All Rights Reserved">جميع الحقوق محفوظة</span></footer>
 <div class="visitor">👁 <span data-ar="زيارات هذا المتصفح:" data-en="This browser:">زيارات هذا المتصفح:</span> <b id="visits">0</b></div>
+
+<a class="floating-whatsapp" href="https://wa.me/201274874604"
+   target="_blank" rel="noopener" aria-label="Contact me on WhatsApp"
+   title="تواصل معي عبر واتساب">✆</a>
+
 <div id="zoom" onclick="closeZoom()"><button onclick="closeZoom()">×</button><img id="zoomImg" alt="Zoom"></div>
 <script>
 let lang="ar";
